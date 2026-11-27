@@ -72,4 +72,15 @@ Always open to a strong Lead/Senior engineering role or an interesting productâ€
     <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/nerdjfpb">
-    <img src="
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://blog.nerdjfpb.com">
+    <img src="https://img.shields.io/badge/BLOG-2563EB?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" />
+  </a>
+  <a href="https://x.com/nerdjfpb">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://instagram.com/nerd_jfpb">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
