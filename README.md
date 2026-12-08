@@ -10,7 +10,7 @@ I build full-stack web, mobile, and AI-powered products that hold up in producti
 
 ### 🚀 Featured work
 
-- **📊 [State of HN Hiring](https://hn.nerdjfpb.com)** ([repo](https://github.com/nerdjfpb/state-of-hn-hiring)) — Open-source job-market tracker parsing 7,329 Hacker News *"Who is hiring?"* comments into 15,572 roles across 3,021 companies. Built with Claude Message Batches, 1-hour prompt caching ($58.61 total backfill), 50 hand-labeled evals, and 47 pre-computed SQL `GROUP BY CUBE` queries served as static JSON in Next.js.
+- **📊 [State of HN Hiring](https://hn.nerdjfpb.com)** ([repo](https://github.com/nerdjfpb/state-of-hn-hiring)) — Open-source job-market report parsing 7,300+ Hacker News *"Who is hiring?"* comments into 15,500+ roles across 3,000+ companies. Built with Claude Message Batches, 1-hour prompt caching ($58.61 total backfill), 50 hand-labeled evals, and 47 pre-computed SQL queries served as static JSON in Next.js.
 - **🎮 [Interactive UI Playground](https://nerdjfpb.com/craft)** — Live, production-inspired UI craft experiments rebuilt outside of private logins: Liquid Glass controls, thermostat comfort dial, drag-and-drop sensor map, optimistic CRM pipeline, single-flight token refresh lab, and live IoT status monitor.
 
 ---
